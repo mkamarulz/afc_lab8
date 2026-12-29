@@ -1,0 +1,6 @@
+{
+  "name": "PY Tap Phone",
+  "description": "Teaching demo of an NFC phone fare card and gate reader for the MRT Putrajaya Line using mock APDU commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

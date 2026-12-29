@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">PY Tap Phone</string>
+    <string name="hce_service_description">PY Tap Phone Demo Fare Card (Mock HCE)</string>
+    <string name="hce_aid_group_description">MRT Putrajaya Line Teaching Demo AID (F0010203040506)</string>
+
+    <string name="role_card">Card</string>
+    <string name="role_gate">Gate</string>
+    <string name="tab_stations">Stations</string>
+    <string name="tab_apdu_log">APDU Log</string>
+
+    <string name="disclaimer_mock_only">Teaching demo • Mock data only • Not a payment card</string>
+    <string name="disclaimer_demo_fare">demo fare, not official</string>
+    <string name="no_official_logos">Independent educational simulator. Not affiliated with any rail operator.</string>
+
+    <string name="nfc_off_title">NFC is turned off</string>
+    <string name="nfc_off_body">Enable NFC in Android settings to tap between two phones.</string>
+    <string name="nfc_unavailable_title">NFC hardware unavailable</string>
+    <string name="nfc_unavailable_body">This device does not have NFC. You can still inspect stations, APDU logs, and test rules.</string>
+    <string name="hce_unsupported_title">Host Card Emulation (HCE) unsupported</string>
+    <string name="hce_unsupported_body">This device cannot act as a Card phone. Switch to Gate mode or use an HCE-capable Android phone.</string>
+    <string name="open_nfc_settings">Open NFC settings</string>
+
+    <string name="status_open">OPEN</string>
+    <string name="status_closed">CLOSED</string>
+    <string name="mode_entry">Entry</string>
+    <string name="mode_exit">Exit</string>
+    <string name="action_new_token">New random token</string>
+    <string name="action_clear_log">Clear</string>
+    <string name="action_reset_balances">Reset DB</string>
+    <string name="search_stations_hint">Search code or station name…</string>
+    <string name="select_station">Select Gate Station</string>
+    <string name="card_ready_title">Ready to tap at Gate</string>
+    <string name="card_ready_subtitle">Hold the back of this phone near the Gate phone\'s NFC reader.</string>
+    <string name="gate_ready_title">Reader armed</string>
+    <string name="gate_ready_subtitle">Hold the Card phone against the back of this device to exchange APDUs.</string>
+    <string name="card_removed_error">Card removed mid-exchange. Hold phones steady and tap again.</string>
+    <string name="empty_apdu_log_title">No APDU frames yet</string>
+    <string name="empty_apdu_log_body">Tap two NFC phones together or run a demo check to inspect ISO 7816-4 commands and responses.</string>
+    <string name="empty_stations_title">No matching stations</string>
+    <string name="empty_stations_body">Try searching by code (e.g. PY23) or station name (e.g. Putrajaya).</string>
+</resources>
